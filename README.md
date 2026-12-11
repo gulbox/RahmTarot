@@ -5,6 +5,7 @@
 <details>
 <summary>버전별 파일</summary>
 
+- [1.0.3 Windows x64 (ZIP)](https://github.com/gulbox/RahmTarot/releases/download/v1.0.3/RahmTarot_Windows_x64.zip)
 - [1.0.2 Windows x64 (ZIP)](https://github.com/gulbox/RahmTarot/releases/download/v1.0.2/RahmTarot_Windows_x64.zip)
 - [1.0.1 Windows x64 (ZIP)](https://github.com/gulbox/RahmTarot/releases/download/v1.0.1/RahmTarot_Windows_x64.zip)
 - [1.0 Windows x64 (ZIP)](https://github.com/gulbox/RahmTarot/releases/download/v1.0/RahmTarot_Windows_x64.zip)
